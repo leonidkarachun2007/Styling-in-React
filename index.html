@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+    .user-info {
+        margin-top: 10px;
+        padding: 8px;
+        border: 1px black solid;
+    }
+</style>
+</head>
+<body>
+    <div id="app"></div>
+    <div id="app2"></div>
+
+    <script type="text/babel">
+        const user = {
+            id: 5,
+            age: 33,
+            firstName: 'Tom',
+            lastName: 'Smith',
+
+            getFullName: function() {
+                return `FirstName: ${this.firstName} LastName: ${this.lastName}`;
+            }
+        };
+
+        const userClassName = "user-info";
+
+        const styleObj = {
+            color: 'red',
+            fontFamily:'Verdana',
+            backgroundColor: 'yellow',
+            border: '2px solid black',
+            borderRadius: '20px'
+        };
+        
+        ReactDOM.createRoot(document.getElementById("app"))
+            .render(
+            <div className={userClassName} style={styleObj}>
+            <p>Полное имя: {user.getFullName()}</p>
+            <p>Возраст: {user.age}</p>
+            </div>
+            // интерполяция
+            );
+
+
+        ReactDOM.createRoot(document.getElementById("app2"))
+        .render(
+            <div className={userClassName}>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Eveniet, error sunt. Dolorum atque asperiores, 
+                    ipsam vitae provident quis earum voluptates. 
+                    Suscipit excepturi rerum iure cumque asperiores dolorum 
+                    labore quod ex.</p>
+                    </div>);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p
+        {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;   
+            padding-left: 10px;       
+        }
+    </style>
+</head>
+<body>
+    <div id="app"> </div>
+
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<!-- Задание 1
+Создайте и запустите приложение React, выводящее
+информацию о вашей любимой книге в браузер. Например:
+название книги, ФИО автора, жанр книги, количество
+страниц, несколько рецензий на неё.
+При разработке нужно использовать  синтаксис JSX. -->
+
+<script type="text/babel">
+
+const Book = {
+    BookName:'CLR Via',
+    Author:'Jefry Richter',
+    Genre:'Education',
+    Pages: 900,
+    Description:'Отличный справочник по Платформе .NET!',
+    Image: '/1.jpg'
+};
+
+const StyleObj={
+    color:'black',
+    backgroundColor: 'beige',
+    border:'2px solid black',
+    marginLeft:'10px',
+    width:'300px' 
+};
+
+const styleImg={
+    width:'200px',
+    height:'300px'
+    
+}
+const div = document.getElementById("app");
+
+const Root = ReactDOM.createRoot(div);
+
+Root.render(
+    <div style={StyleObj}>
+        <div>
+          <img src= {Book.Image} style={styleImg}/>
+         </div>
+         <div>
+            <p>{Book.BookName}</p>
+            <p>{Book.Author}</p>
+            <p>{Book.Genre}</p>
+            <p>{Book.Pages}</p>
+            <p>{Book.Description}</p>
+         </div>           
+    </div>    
+);
+</script>
+
+</body>
+</html>

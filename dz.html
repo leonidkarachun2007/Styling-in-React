@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+    body {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;   
+    }
+</style>
+</head>
+<body>
+    <!-- <div id="app"> </div>
+    <script type="text/babel">
+        const Aboutme = {
+            name: 'Leonid',
+            surname: 'Karachun',
+            number: '+380679757272',
+            email: 'leonidkarachun120907@gmail.com'
+        };
+
+        const StyleObj={
+    color:'black',
+    backgroundColor: 'green',
+    width:'300px' 
+};
+
+        const div = document.getElementById("app")
+       const Root = ReactDOM.createRoot(div);
+
+       Root.render(
+        <div style={StyleObj}>
+                     <div>
+            <p>{Aboutme.name}</p>
+            <p>{Aboutme.surname}</p>
+            <p>{Aboutme.number}</p>
+            <p>{Aboutme.email}</p>
+         </div>           
+            </div>
+       );
+
+
+
+    </script> -->
+
+    <div id="app"> </div>
+
+    <script type="text/babel">
+        const Odesa = {
+            city: 'Odessa',
+            country: 'Ukraine',
+            year: '1794',
+            image_one: '/img1.jpg',
+            image_two: '/img2.jpg',
+           image_three: '/img3.jpg',
+        image_four: '/img4.jpg',
+        image_five: '/img5.jpg',
+         image_six: '/img6.avif',
+        }
+
+        const styleImg={
+    width:'200px',
+    height:'300px'
+    
+}
+
+        const StyleObj={
+    color:'black',
+    backgroundColor: '#F5F5DC',
+    width:'900px'
+        }
+
+const div = document.getElementById("app")
+const Root = ReactDOM.createRoot(div);
+
+Root.render(
+    <div style={StyleObj}>
+            <div>
+                <p>{Odesa.city}</p>
+                <p>{Odesa.country}</p>
+                <p>{Odesa.year}</p>
+                </div>
+                        <div>
+            <img src= {Odesa.image_one} style={styleImg}/>
+            <img src= {Odesa.image_two} style={styleImg}/>
+            <img src= {Odesa.image_three} style={styleImg}/>
+            <img src= {Odesa.image_four} style={styleImg}/>
+            <img src= {Odesa.image_five} style={styleImg}/>
+            <img src= {Odesa.image_six} style={styleImg}/>
+            </div>
+        </div>
+);
+
+
+    </script>
+</body>
+</html>
